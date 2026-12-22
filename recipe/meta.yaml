@@ -1,13 +1,13 @@
 {% set name = "smbprotocol" %}
-{% set version = "1.17.0" %}
+{% set version = "1.18.0" %}
 
 package:
   name: {{ name|lower }}
   version: {{ version }}
 
 source:
-  url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
-  sha256: bcc27edfff7d727a7eb30424138766e1ee216ae2ffc1af03dab0448f29c4731c
+  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
+  sha256: e365ecc5d00bc241ecd34e5e4d0c87324f41939021d8d42bc281140d3d54c7ec
 
 build:
   number: 0
